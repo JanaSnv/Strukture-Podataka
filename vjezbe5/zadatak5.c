@@ -2,14 +2,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <ctype.h>
-#include <string.h>
 
 typedef struct stack* position;
 
 typedef struct stack {
 	int number;
 	position next;
-} stack; //stoj je kao lista al mogu samo upisivat i brisat sa vrha stoga
+} stack; //stog je kao lista al mogu samo upisivat i brisat sa vrha stoga
 
 int push(int number, position head) {
 
